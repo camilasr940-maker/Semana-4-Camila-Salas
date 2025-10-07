@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Productos</title>
+</head>
+<body>
+    <h1>Registrar Nuevo Producto</h1>
+    <form action="registro.jsp" method="post">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="precio">Precio:</label><br>
+        <input type="number" id="precio" name="precio" step="0.01" required><br><br>
+
+        <label for="stock">Stock:</label><br>
+        <input type="number" id="stock" name="stock" required><br><br>
+
+        <input type="submit" value="Guardar Producto">
+    </form>
+    <br>
+    <p><a href="lista.jsp">Ver Lista de Productos</a></p>
+</body>
+</html>
